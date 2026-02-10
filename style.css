@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.event{
+    font-size: 50px;
+    text-align: center;
+}
+
+.assignment{
+    font-size: 40px;
+    text-decoration: underline;
+    text-align: center;
+}
+
+.link{
+   font-size: 20px;
+   color: black;
+   font-weight: 600;
+   display: inline-block;
+   margin: 30px 100px;
+   border: 2px solid transparent;
+   padding: 10px 20px;
+   border-radius: 4px;
+   transition: all 0.9s ease-in-out;
+   background-color: grey;
+   color: white;
+}
+
+.link:hover{
+    background-color: white;
+    border: 2px solid grey;
+    color: black;
+}
+
+h1{
+    padding: 0px 100px 12px;
+    text-decoration: underline;
+}
+
+.images{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin: 0px 100px;
+}
+
+.images .mbl{
+    width: calc((100% - 60px) / 4);
+    border: 1px solid transparent;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+    border-radius: 5px;
+    height: 60vh;
+    cursor: pointer;
+}
+
+.images .mbl img{
+    width: 100%;
+    height: 50vh;
+    border-radius: 5px;
+}
+
+.images .mbl p{
+    padding: 10px 10px;
+    color: grey;
+}
+
+.students{
+    margin-top: 30px;
+}
+
+form{
+    margin: 10px 100px;
+}
+
+form label{
+    font-size: 22px;
+}
+
+form label input{
+    width: 18%;
+    height: 35px;
+    font-size: 20px;
+}
+
+form button{
+    font-size: 20px;
+    padding: 5px 15px;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid grey;
+    cursor: pointer;
+}
+
+table{
+    margin: 50px 100px;
+    border: 1px solid black;
+    border-spacing: 7px;
+}
+
+table tr th{
+    border: 1px solid grey;
+    padding: 10px 20px;
+    font-size: 22px;
+}
+
+table tbody tr td{
+    border: 1px solid grey;
+    padding: 10px 20px;
+    font-size: 22px;
+}
+
+table tbody tr td button{
+    padding: 5px 15px;
+    font-size: 20px;
+    border: 1px solid grey;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.img img{
+    width: 600px;
+    border-radius: 5px;
+    margin: 50px 100px;
+    cursor: pointer;
+}
+
+.count{
+    font-size: 40px;
+}
+
+.counter{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    margin-left: 100px;
+    margin-bottom: 50px;
+}
+
+.counter button{
+    font-size: 20px;
+    padding: 10px 25px;
+    cursor: pointer;
+    border-radius: 5px;
+    outline: none;
+    border: 2px solid grey;
+    transition: all 0.5s ease-in-out;
+    background-color: whitesmoke;
+}
+
+.counter button:hover{
+    background-color: gray;
+}
+
+.counter p{
+    border: 2px solid black;
+    font-size: 20px;
+    padding: 10px 30px;
+    border-radius: 5px;
+    background-color: rgb(207, 207, 207);
+}
